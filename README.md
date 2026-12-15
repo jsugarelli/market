@@ -5,7 +5,7 @@
 
 # Language / Sprache
 This Readme file is available in two languages.
-Dieses Readme is in zwei Sprachen verfügbar.
+Dieses Readme ist in zwei Sprachen verfügbar.
 
 🇩🇪 [Deutsch](#deutsch) | 🇬🇧 [English](#english)
 
@@ -91,11 +91,11 @@ Der Market Simulator stellt Ihnen als Benutzer eine ganze Reihe praktischer Funk
 * Flexibles An- und Abschalten der Anzeige von Konsumentenrente, Produzentenrente und Gesamtwohlfahrt vor und nach der Veränderung der exogenen Variablen
 * Änderung der Kurvenparameter (Achsenabschnitt/Steigung oder Elastizität von Angebots- und Nachfragekurve)
 * Steuerung der Grafikanzeige (Achsenskalierung, Gitterlinien)
-* Umschalten der Benutzeroberfläche zwischen Deutsch, Englisch, Französisch, Spanisch, Italienisch, Portugiesisch und Niederländisch.
+* Umschalten der Benutzeroberfläche zwischen Deutsch, Englisch, Französisch, Spanisch, Italienisch, Portugiesisch, Niederländisch, Russisch, Ukrainisch, Hindi, Chinesisch und Japanisch.
 
 ### Kernfunktionen für den Bereitsteller (zum Beispiel Universität)
 
-Als Bereitsteller, der die App für eine Benutzergruppe anbietet, können Sie viele Aspekte des Market Simulators durch entsprechende Konfigurationseinstellungen anpassen und auf Ihre Bedürfnisse zuschneiden; dazu gehören zum Beispiel die Standardsprache der Benutzeroberfläche, die Farben sowie die Verfügbarkeit von Features wie vorgefertigte Szenarien oder Szenarienanalyse mit Hilfe künstlicher Intelligenz (KI). Vorgefertigte Szenarien erlauben es Ihnen, Ihren Anwendern fertige Szenarien zur Benutzung anzubieten (etwa die Erhhöhung der Faktorpreise oder die Einführung einer Steuer), die mit einem erklärenden Text versehen werden können. Durch Freigabe des KI-Features (setzt einen OpenRouter-API-Schlüsselvoraus) können Sie Ihren Anwendern gestatten, eigene Szenarien verbal einzugeben und die künstliche Intelligenz diese Szenarien dann in entsprechende Kurvenverschiebungen übersetzen und verbal erklären lassen.
+Als Bereitsteller, der die App für eine Benutzergruppe anbietet, können Sie viele Aspekte des Market Simulators durch entsprechende Konfigurationseinstellungen anpassen und auf Ihre Bedürfnisse zuschneiden; dazu gehören zum Beispiel die Standardsprache der Benutzeroberfläche, die Farben sowie die Verfügbarkeit von Features wie vorgefertigte Szenarien oder Szenarienanalyse mit Hilfe künstlicher Intelligenz (KI). Vorgefertigte Szenarien erlauben es Ihnen, Ihren Anwendern fertige Szenarien zur Benutzung anzubieten (etwa die Erhöhung der Faktorpreise oder die Einführung einer Steuer), die mit einem erklärenden Text versehen werden können. Durch Freigabe des KI-Features (setzt einen OpenRouter-API-Schlüssel voraus) können Sie Ihren Anwendern gestatten, eigene Szenarien verbal einzugeben und die künstliche Intelligenz diese Szenarien dann in entsprechende Kurvenverschiebungen übersetzen und verbal erklären lassen.
 
 ## Wie kann ich als Benutzer den Market Simulator verwenden?
 
@@ -104,7 +104,7 @@ Ein deutschsprachiges Tutorial-Video zur Verwendung des Market Simulators ist au
 
 ### Aufbau der Benutzeroberfläche
 
-Der Market Simulator präsentiert sich mit einer **übersichtlichen Benutzeroberfläche**, die in mehrere Bereiche unterteilt ist. Im linken Bereich finden Sie allgemeine Einstellungen, während rechts die eigentliche Simulation gesteuert und deren grafische und quantitative Analyse angezeigt wird. Der rechte Bereich gliedert sich in die *Vorgaben*, die die Simulation definieren, die *grafische Analyse*, die die Simulation grafisch darstellt, und, sofern dies unter den Anzeigeeinstellungen aktiviert ist, die *quantitative Analyse*, mit der zahlreiche numerische Ergebnisse angezeigt (wie Gleichgewichtspreise und -mengen, Kosumenten- und Produzentenrente, Gesamtwohlfahrt, Steuer- und Subventionsinzidenzen) werden können.
+Der Market Simulator präsentiert sich mit einer **übersichtlichen Benutzeroberfläche**, die in mehrere Bereiche unterteilt ist. Im linken Bereich finden Sie allgemeine Einstellungen, während rechts die eigentliche Simulation gesteuert und deren grafische und quantitative Analyse angezeigt wird. Der rechte Bereich gliedert sich in die *Vorgaben*, die die Simulation definieren, die *grafische Analyse*, die die Simulation grafisch darstellt, und, sofern dies unter den Anzeigeeinstellungen aktiviert ist, die *quantitative Analyse*, mit der zahlreiche numerische Ergebnisse angezeigt (wie Gleichgewichtspreise und -mengen, Konsumenten- und Produzentenrente, Gesamtwohlfahrt, Steuer- und Subventionsinzidenzen) werden können.
 
 ### Anpassung der Grundeinstellungen
 
@@ -149,11 +149,11 @@ Falls vom Bereitsteller aktiviert, können Sie:
 Wenn diese Funktion aktiviert ist, können Sie:
 * **Eigene Szenarien als Freitext** eingeben
 * Die KI analysiert Ihre Beschreibung und simuliert die entsprechenden Marktveränderungen
-* Sie erhalten neben der Grafik und (sofern von Ihnen aktiviert) quantitativen Resultaten auch eine verbale Erklärungen der Marktveränderung
+* Sie erhalten neben der Grafik und (sofern von Ihnen aktiviert) quantitativen Resultaten auch eine verbale Erklärung der Marktveränderung
 
 ### Sprache und Internationalisierung
 
-* Schalten Sie die Benutzeroberfläche *zwischen unterschiedlichen Sprachen* um; derzeit angeboten werden neben Englisch, Detusch, Französisch, Spanisch, Italienisch, Portugiesisch, Niederländisch, Russisch, Ukrainisch, Hindi, Chinesisch sowie Japanisch.
+* Schalten Sie die Benutzeroberfläche *zwischen unterschiedlichen Sprachen* um; derzeit angeboten werden Englisch, Deutsch, Französisch, Spanisch, Italienisch, Portugiesisch, Niederländisch, Russisch, Ukrainisch, Hindi, Chinesisch sowie Japanisch.
 * Alle Beschriftungen, Erklärungen und die Benutzeroberfläche werden in der gewählten Sprache angezeigt
 * Auch die KI-Analyse liefert Ergebnisse in der gewählten Sprache
 * Vom Bereitsteller vorgegebene Szenarien bleiben in jener Sprache, in der der Bereitsteller sie eingibt
@@ -178,7 +178,7 @@ Da die umfassende AGPL-Lizenz dies zuläßt (siehe unten), können Sie als Berei
 * `title`: Steuert den Titel der App.
 * `logo`: Pfad zu einer Logo-Datei, die auf der Benutzeroberfläche im linken Bereich oberhalb des Titels angezeigt wird. Ist `logo` leer, wird kein Logo angezeigt.
 * `max_logo_height`: Steuert die maximale Höhe des Logos auf der Benutzeroberfläche und erlaubt so eine Skalierung des Logos.
-* `disclaimer_text`: Es besteht die Möglichkeit eine graue Disclaimer-Box anzuzeigen über dem Logo/Titel anzuziegen. Steuert den Text der Disclaimer-Box. Ist `disclaimer_text` leer, wird die Disclaimer-Box nicht angezeigt.
+* `disclaimer_text`: Es besteht die Möglichkeit eine graue Disclaimer-Box über dem Logo/Titel anzuzeigen. Steuert den Text der Disclaimer-Box. Ist `disclaimer_text` leer, wird die Disclaimer-Box nicht angezeigt.
 * `ask_confirmation`: Steuert, ob der Benutzer aufgefordert wird, die Kenntnisnahme des Disclaimer zu bestätigen; nachdem er bestätigt hat, dass er den Disclaimer gelesen hat, wird die Disclaimer-Box in der laufenden Session nicht mehr angezeigt; ist `ask_confirmation` false, wird der Disclaimer dauerhaft angezeigt.
 * `demand_slope`, `demand_intercept`, `supply_slope`, `supply_intercept`: Steuern die Anfangswerte für die Steigung und den Achsenabschnitt der Nachfrage- und Angebotskurve (können vom Benutzer geändert werden).
 * `supply_color`, `demand_color`, `equilibrium_color`, `deadweightloss_color`, `gov_income_color`, `gov_expenses_color`: Steuern die Farben der einzelnen Kurven und Flächen in der Grafik. Alle Farbwerte sind im RGB-Format als Dreier-Tupel von Zahlen zwischen 0 und 1 definiert.
@@ -226,7 +226,7 @@ Standardmäßig verwendet die App das Claude Sonne 3.5-Modell von Anthropic mit 
 Die KI-Analyse ist ein experimentelles Feature. Da künstliche Intelligenzen inhärent indeterministische Systeme sind, kann das Ergebnis einer Analyse von einem Durchlauf zum anderen variieren. Auch kann die KI Fehler bei der Interpretation des vom Benutzer eingegebenen Szenarios machen oder die Antwort verweigern, obwohl die Benutzereingabe ein valides Szenario darstellt. Weisen Sie Ihre Benutzer auf diese Beschränkungen hin.
 
 ### Arbeit mit neuen/zusätzlichen Sprachen
-Die Benutzeroberfläche von Market Simulator kommt in 12 verschiedenen Sprachen (Deutsch, Englisch, Französisch, Spanisch, Italienisch, Portugiesisch, Niederländisch, Russisch, Ukrainisch, Hindi, Chinesisch sowie Japanisch). Wenn Sie die Benutzeroberfläche in einer weiteren Sprache anzeigen möchten, müssen Sie lediglich die Datei `translations.py` anpassen. Dort müssen Sie zunächst unter `language_flags` die neue Sprache einfügen. `language_flags` steuert, welche Sprachen für den Benutzer links in den Einstellungen auswählbar sind. Danach müssen Sie dem Dictionary `translations` ein neues Dictionary hinzufügen, dessen Namen das `language_flags`-Kürzel der neuen Sprache ist. Dieses Dictionary enthält die Übersetzungen für die einzelnen Texte der Benutzeroberfläche. Starten Sie am besten mit einer Kopie einer der bereits vorhandenen Sprachen und passen Sie von da aus die einzelnen Texte an, um nichts zu übersehen.
+Die Benutzeroberfläche von Market Simulator kommt in 12 verschiedenen Sprachen (Deutsch, Englisch, Französisch, Spanisch, Italienisch, Portugiesisch, Niederländisch, Russisch, Ukrainisch, Hindi, Chinesisch sowie Japanisch). Wenn Sie die Benutzeroberfläche in einer weiteren Sprache anzeigen möchten, müssen Sie lediglich die Datei `translations.py` anpassen. Dort müssen Sie zunächst unter `language_flags` die neue Sprache einfügen. `language_flags` steuert, welche Sprachen für den Benutzer links in den Einstellungen auswählbar sind. Danach müssen Sie dem Dictionary `translations` ein neues Dictionary hinzufügen, dessen Name das `language_flags`-Kürzel der neuen Sprache ist. Dieses Dictionary enthält die Übersetzungen für die einzelnen Texte der Benutzeroberfläche. Starten Sie am besten mit einer Kopie einer der bereits vorhandenen Sprachen und passen Sie von da aus die einzelnen Texte an, um nichts zu übersehen.
 
 
 ## Fragen, Anregungen, Pull Requests, Development Roadmap
