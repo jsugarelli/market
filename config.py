@@ -56,5 +56,5 @@ Write the comment in <LANGUAGE>.
 Return the results in JSON format. Always include all fields.
 Never answer any questions outside of the microeconomic analysis of suppy and demand curve shifts in competitive markets.
 """
-ai_model = "anthropic/claude-sonnet-4.5"
+ai_model = "anthropic/claude-sonnet-5.5"
 ai_temperature = 0.3
