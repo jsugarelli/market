@@ -453,6 +453,8 @@ def callback_scenarios():
     
 def callback_language_change():
     st.session_state["language"] = st.session_state["language_selector"]
+    if "gallery_choice" in st.session_state:
+        st.session_state["gallery_choice"] = st.session_state["gallery_selected"]
 
 def callback_pricelimits():
     try:
@@ -551,9 +553,10 @@ with tabs[1]:
 if st.session_state["use_gallery"]:
     if st.session_state["has_gallery"]:    
         with tabs[2]:
+            scenario_placeholder = get_translation("SCENARIOS_PLACEHOLDER")
             gallery_entry_names = ["(bitte wählen)"] + [s for s in st.session_state["gallery_entries"].keys()]
             st.write(get_translation("SCENARIOS_INSTRUCTIONS"))
-            gallery_option = st.selectbox(label=get_translation("SCENARIOS_LABEL"), label_visibility="hidden", options = gallery_entry_names, on_change=callback_scenarios, key="gallery_choice", index = gallery_entry_names.index(st.session_state["gallery_selected"]))
+            gallery_option = st.selectbox(label=get_translation("SCENARIOS_LABEL"), label_visibility="hidden", options = gallery_entry_names, format_func=lambda option: scenario_placeholder if option == "(bitte wählen)" else option, on_change=callback_scenarios, key="gallery_choice", index = gallery_entry_names.index(st.session_state["gallery_selected"]))
 
 
 # Modify the AI tab content
